@@ -1,0 +1,706 @@
+uk:
+  layouts:
+    application:
+      script_list: "Скрипти"
+      forum: "Форум"
+      help: "Допомога"
+      sign_in: "Увійти"
+      submenu: "Більше"
+      advanced_search: "Розширений пошук"
+      user_list: "Список користувачів"
+      libraries: "Бібліотеки"
+      moderator_log: "Лог модератора"
+  scripts:
+    created_date: "Створено"
+    updated_date: "Оновлено"
+    total_installs: "Всього встановлень"
+    daily_installs: "Щоденних встановлень"
+    ratings: "Рейтинги"
+    author_name: "Автор"
+    version_number: "Версія"
+    license: "Ліцензія"
+    no_license: "Н/Д"
+    compatibility: "Сумісність"
+    compatible_with_browser: "Сумісний з %{browser}"
+    incompatible_with_browser: "Несумісний з %{browser}"
+    applies_to: "Відноситься до"
+    applies_to_link_title:
+      one: "Подивіть ще %{count} скрипт для %{site}"
+      few: "Подивіть ще %{count} скрипта для %{site}"
+      many: "Подивіть ще %{count} скриптів для %{site}"
+      other: "Подивіть ще %{count} скриптів для %{site}"
+    applies_to_all: "Всі сайти"
+    install: "Встановити цей скрипт"
+    install_css: "Встановити як користувацький стиль"
+    install_help: "?"
+    install_help_title: "Як встановити"
+    update: "Оновитися до версії %{version}"
+    downgrade: "Відкотитися до версії %{version}"
+    reinstall: "Перевстановити версію %{version}"
+    old_version_warning: "Це застаріла версія скрипта. Якщо її встановити, новіша версія ніколи не буде встановлена. Все одно встановити?"
+    post_install:
+      promoted_script_intro: "Вам також може сподобатись..."
+      similar_script_html: "%{name} - %{description}"
+    library_instructions_html: "Цей скрипт не слід встановлювати безпосередньо. Це - бібліотека для інших скриптів для включення в мета директиву %{code}"
+    deleted_notice: "Цей скрипт було видалено."
+    deleted_notice_with_reason: "Цей скрипт було видалено через %{report_link:ця скарга}."
+    deleted_notice_with_related: "Скрипт, який ви запитуєте, був видалений, але ось деякі пов'язані скрипти."
+    deleted_notice_with_related_and_reason: "Скрипт, який ви запитуєте, був видалений через %{report_link:this report}, але ось деякі пов'язані скрипти."
+    deleted_undelete_notice_html: "Цей сценарій був заблокований модератором і не може бути відновлений з причини \"<i>%{delete_reason}</i>\"."
+    deleted_locked_author_notice_html: "Цей скрипт був видалений модератором у відповідь до %{report_link:this report} і більше не доступний для інших. Причина: \"<i>%{delete_reason}</i>\". Будь ласка, перегляньте %{code_rules_link:%{site_name}%{site_name}правила}. Якщо ви гадаєте що це помилка, ви можете %{appeal_link:submit an appeal} цього видалення. Не перевикладайте цей скрипт; це може призвести до блокування%{site_name}."
+    deleted_author_notice: "Цей сценарій був видалений і не є доступним для інших користувачів. Ви можете відновити його із вкладки \"Видалити\"."
+    version_notice_html: "Від %{date}. Дивіться %{latest_version_link}."
+    version_notice_latest_version_link: "остання версія"
+    reported_notice: "\"%{script_name}\" було відправлено на перевірку та очікує перегляду модератором."
+    reported_notice_for_author: "Цей сценарій буде недоступним іншим користувачам, поки його не перегляне оператор."
+    info_page: "Інформація"
+    code_page: "Код"
+    wrap_lines: "Переніс слів"
+    history_page: "Історія"
+    feedback_page: "Відгуки (%{count})"
+    stats_page: "Статистика"
+    derivatives_page: "Подібні"
+    update_page: "Оновити"
+    delete_page: "Видалити"
+    delete_explanation: "Видалення скрипту робить його недоступним для всіх окрім вас і модераторів Greasy Fork'у. Ви можете його повернути будь-коли."
+    delete_update_behaviour: "Що ви хочете, щоб трапилось вже зі встановленими версіями вашого скрипту?"
+    delete_update_behaviours:
+      keep: "Вони залишаться таким як є."
+      blanked: "Хочу, щоб вони оновились до пустого скрипту. Ця дія є корисною, коли скрипт має негативний ефект на сайтах для яких він призначений."
+      redirect: "Вони будуть перенаправлені і оновлять до скрипту, яки ви вкажете нижче."
+    delete_permanently_heading: "Повне знищення"
+    delete_permanently_explanation_html: >-
+        <p>Видалення сценарію назавжди видалить його та всі пов’язані записи, за винятком
+        обговорень на форумі та журналу дій модератора.</p> <p>Ваш скрипт буде видалено
+        через 7 днів після вашого запиту. Ви можете скасувати видалення за цей час.
+        Якщо ви цього не зробите, ніхто, навіть модератори, не зможуть відновити ваш
+        скрипт.</p>
+    delete_permanently_confirm: "Ви впевнені, що хочете назавжди видалити ваш скрипт?"
+    delete_permanently_submit: "Надіслати запит на повне знищення"
+    delete_permanently_immediate_submit: "Повністю видалити"
+    delete_permanently_notice: "Запит на остаточне видалення було прийнято. Ваш скрипт буде повністю видалено через 7 днів."
+    delete_permanently_already_requested: "Ви подали запит на повне знищення %{datetime}."
+    delete_permanently_notice_immediate: "Скрипт був повністю видалений."
+    cancel_delete_permanently_submit: "Відмінити запит на повне знищення"
+    cancel_delete_permanently_notice: "Ваш запит на повне знищення був скасований. Ваш сценарій досі не видно для інших."
+    delete_permanently_rejected_locked: "Цей скрипт заблокований і не може бути повністю видалений"
+    admin_page: "Адміністратор"
+    admin:
+      title: "%{script_name} - Адмін"
+      promoted_heading: "Розкручений сценарій"
+      promoted_explanation: "Коли встановлений скрипт, %{site_name} користувач може запропонувати інший скрипт з вашого обраного."
+      promoted_script_label: "URL-адреса скрипта для підвищення"
+      promoted_submit: "Встановити розкручений сценарій"
+      sync_heading: "Синхронізація ресурсів"
+      locale_heading: "Мова за замовчуванням"
+      locale_example_html: "Локалізація цього тексту: <i>%{text}</i>"
+      locale_multiple_note: "Зверніть увагу, що %{meta_keys_link:для скрипта можна визначити кілька локалізацій}."
+      update_locale: "Оновити мову"
+      no_moderator_logs: "Модератори не виконали жодних дій над цим сценарієм."
+      compare_title: "Повірняти з іншим скриптом."
+      compare_to: "Скрипт на %{site_name} для порівняння (URL)"
+      compare_button: "Порівняти"
+      compare_must_be_local_url: "Сценарій для порівняння має бути URL на %{site_name}."
+      compare_cleaned_code_unavailable: "Порівняння чистого коду скрипта ще недоступне. "
+      checkup:
+        title: Перевірка
+    history_title: "%{script_name} - Історія версій"
+    history_only_code_changes_info: "Це версії цього скрипту, де код був змінений."
+    history_all_changes_link: "Показати всі версії."
+    history_all_changes_info: "Це всі версії цього скрипту."
+    history_only_code_changes_link: "Показати тільки версії, де присутні зміни в коді."
+    diff_button: "Порівняти обрані версії"
+    list_all_script_versions: "Показати всі версії сценарію"
+    code_title: "%{script_name} - Початковий код"
+    feedback_title: "%{script_name} - Відгуки"
+    feedback_no_discussions_html: "Ще не було опубліковано жодної дискусії. %{start_first_discussion_link}"
+    feedback_no_discussions_on_page_form: "Жодного обговорення ще не опубліковано."
+    feedback_report_instead: "Якщо ви вважаєте, що цей сценарій порушує %{rules_link:правила %{site_name}}, будь ласка, %{report_link:зголосіть його для видалення}."
+    feedback_start_first_discussion_link: "Будьте першим, хто напише про цей скрипт."
+    stats_title: "%{script_name} - Статистика"
+    stats_daily_installs_heading: "Щоденні встановлення"
+    stats_weekly_installs_heading: "Тижневі встановлення"
+    stats_daily_update_checks_heading: "Щоденні перевірки оновлень"
+    stats_daily_installs_date_column_heading: "Дата"
+    stats_daily_installs_install_count_column_heading: "Встановлень"
+    stats_daily_installs_update_check_count_column_heading: "Перевірки оновлень"
+    stats_raw_data_header: "Необроблені дані"
+    stats_download_raw_data_html: "Завантажити всі дані як: %{links}"
+    stats_no_data: "Н/Д"
+    stats_filters: "Фільтр: %{filter_options}"
+    stats_filter_options:
+      month: Останні 30 днів
+      year: Останні 365 днів
+      all: Увесь час
+    derivatives_title: "%{script_name} - Подібні"
+    derivatives_intro: "Ці сценарії можуть ґрунтуватись на ваших (або ваші можуть ґрунтуватись на них). Якщо ви знайшли приклад несанкціонованого використання вашого коду, зголосіть його із вкладки відгуків сценарію."
+    derivatives_script_html: "%{script} від %{user}, ліцензія: %{license} %{diff_link:[Diff]}"
+    derivatives_exact_copies_heading: "Точні копії"
+    derivatives_exact_copies_list_intro: "Наступні скрипти мають такий самий код, як і ваш:"
+    derivatives_exact_copies_item_html: "%{script_link} від %{author_links} - версії: %{version_list}"
+    derivatives_exact_copes_none: "Більше немає скриптів на %{site_name}, що мають такий самий код, як і цей скрипт."
+    derivatives_similar_heading: "Схожі скрипти"
+    derivatives_similar_info: "Ми періодично перевіряємо найсвіжіші версії всіх інших скриптів, щоб знайти ті, що найбільш схожі на ваш. Ми також перевіряємо щоразу, коли ви публікуєте оновлення свого скрипта і на вимогу."
+    similarity_score:
+      high: Дуже схожі
+      medium: Помірно схожі
+      low: Дещо схожі
+      none: Не схожі
+    derivatives_similar_none: "Немає скриптів, схожих до вашого."
+    derivatives_similar_item: "%{score}: %{diff_link:[Diff]} %{script}"
+    derivatives_similar_last_check_html: "Ми востаннє перевірили подібні скрипти до вашого %{date}."
+    derivatives_similar_last_check_soon: "Ми скоро перевіримо скрипти, подібні до вашого."
+    derivatives_similar_last_check_again_soon_html: "Ми востаннє перевіряли наявність сценаріїв, схожих на ваші, о %{date}. Незабаром ми здійснимо перевірку ще раз."
+    derivatives_similar_check_now: "Перевірити зараз"
+    derivatives_similiar_queued: Перевірка на схожість буде завершена через кілька хвилин.
+    listing_title_all_sites: "Скрипти користувачів для всіх сайтів"
+    listing_description_all_sites: "Скрипти користувачів, що додають нові функції і видаляють помилки на всіх сайтах"
+    listing_title_for_site: "Скрипти користувачів для %{site}"
+    listing_description_for_site: "Скрипти користувачів, що додають нові функції і видаляють помилки на %{site}"
+    listing_title_for_search: "'%{search_string}' скрипти користувачів"
+    listing_title_for_code_search: "'%{search_string}' скрипти користувачів"
+    listing_description_for_code_search_html: "Пошук коду для <code>%{search_string}</code>"
+    listing_title_generic: "Скрипти Користувачів"
+    listing_title_for_favorites: "%{set_name} (Від %{user_name})"
+    listing_description_generic: "Скрипти користувачів, що додають нові функції і видаляють помилки на сайтах якими ви користуєтесь"
+    listing_sort_label: "Сортувати по:"
+    listing_sort_relevance: "Доречності"
+    listing_sort_daily_installs: "Кількості щоденних встановлень"
+    listing_sort_total_installs: "Кількості встановлень загалом"
+    listing_sort_ratings: "Рейтингах"
+    listing_sort_created: "Даті створення"
+    listing_sort_updated: "Даті оновлення"
+    listing_sort_name: "Назві"
+    listing_sort_entry_locales: 'Мови'
+    listing_filter_by_site_label: "Показати сценарії для:"
+    listing_filter_by_site_disable: "Всі"
+    listing_filter_by_site_all_sites: "(Всі сайти)"
+    listing_filter_by_language_label: "Мова:"
+    listing_filter_by_site_more_sites: "Більше..."
+    listing_filter_by_authorship_label: "Авторство:"
+    listing_no_scripts: "Скриптів не знайдено."
+    listing_created_feed: "Нові скрипти"
+    listing_updated_feed: "Оновлені скрипти"
+    listing_none: "(Жодного)"
+    listing_set_locale_filter: "Показано результати для всіх мов. %{set_filter_link: Показати результати лише: %{language} .}"
+    listing_remove_locale_filter: "Показано результати лише такою мовою: %{language}. %{remove_filter_link:Показати результати для всіх мов.}"
+    listing_language_all: "Всі"
+    listing_language_js: "JavaScript"
+    listing_language_css: "CSS"
+    listing_author:
+      all: Всі автори
+      me: Мої скрипти
+      user: Скрипти від %{author_name}
+    import: "Імпортувати скрипти"
+    new: "Опублікуйте свій скрипт"
+    new_css: "Опублікуйте свій стиль"
+    support_site: "Відвідайте сайт підтримки автора."
+    support_email: "Надішліть E-mail автору для підтримки."
+    contribution_no_amount: "Зробіть внесок, як подяку %{author}'у."
+    contribution_with_amount: "Зробіть внесок, як подяку %{author}'у. Пропонований внесок %{amount}."
+    contribution_bitcoin_no_amount_html: "Подякуйте %{author}'у надіславши Bitcoin на %{address}."
+    contribution_bitcoin_with_amount_html: "Подякуйте %{author}'у надіславши Bitcoin на %{address}. Пропонований внесок %{amount}."
+    locale_explanation_html: "Повинен підходити до мови полів <code>@name</code> та <code>@description</code>, і першої додаткової інформації."
+    locale_auto_select: "(Автоматичне визначення)"
+    sets_label: "В наборах скриптів:"
+    sets_label_no_sets: "Набори скриптів:"
+    sets_remove_inclusion: "Видалити з %{set_name}"
+    sets_remove_exclusion: "Видалити виключення з %{set_name}"
+    sets_add_inclusion: "Додати до %{set_name}"
+    sets_add_exclusion: "Додати виключення з %{set_name}"
+    sets_add_to_new: "Створити новий набір"
+    rules_summary_html: "Скрипт повинен бути <strong>належним чином описаний</strong>, не може бути <strong>закодований</strong> або <strong>стиснутий</strong>, повинен відповідати <strong>авторському праву</strong>, і обмеженим в використанні <strong>зовнішнього коду</strong>. %{full_rules_link}"
+    rules_summary_link_to_full: "Прочитати всі правила."
+    syncing_notice_html: "Цей скрипт використовує %{syncing_notice_sync_type}. Будь-які оновлення, внесені в код тут будуть перезаписані при синхронізації."
+    syncing_notice_sync_type_manual: "ручну синхронізацію з %{sync_identifier}"
+    syncing_notice_sync_type_automatic: "автоматичну синхронізацію з %{sync_identifier}"
+    upload_label: "Або завантажте:"
+    enable_source_code_editor_label: "Ввімкнути редактор коду з підсвічуванням синтаксису"
+    changelog_note: "Які зміни відбулись в цій версії?"
+    additional_info_note: "Більш розгорнутий опис, вказівки і т. д."
+    post_new_script: "Опублікувати скрипт"
+    post_updated_script: "Опублікувати нову версію"
+    type_1_html: "Загальний скрипт користувачів - скрипт який всі користувачі можуть бачити і використовувати."
+    type_3_html: "Бібліотека - скрипт, може бути підключений за допомогою <code>@require</code> з іншого скрипта, але не встановлюється безпосередньо."
+    override_warning_checkbox_label: "Все одно зберегти"
+    warning_version_not_incremented_html: "Ви оновили код, але не збільшили номер <code>@version</code>. Користувачі, які раніше встановили ваш скрипт не отримають оновлення коду."
+    warning_version_missing_html: "Ви не вказали <code>@version</code>. <code>@version</code> потрібна для отримання оновлень користувачами. Ви можете вказати версію так: <code>// @version 1.0</code>."
+    warning_version_missing_generate_automatically_html: "Генерувати <code>@version</code> автоматично"
+    warning_namespace_missing_generate_automatically_html: "Генерувати <code>@namespace</code> автоматично"
+    warning_namespace_changed_html: "Ваше <code>@namespace</code> змінилося. Незмінний <code>@namespace</code> дозволяє користувачам повторно встановивши ваш скрипт, оновити його."
+    warning_potentially_minified_html: "Ваш сценарій виглядає неначе він може містити стиснений (minified) код. Якщо ви використовуєте стиснуту бібліотеку, будь ласка замість коду приєднайте її за допомогою поля <code>@require</code> з %{allowed_requires_link}. Скрипти з мінімізованим кодом підлягають видаленню."
+    warning_automatic_sensitive_html: "Ваш сценарій створений для %{sensitive_domains}, отже, буде позначений як дорослий контент."
+    warning_potentially_minified_allowed_requires_link: "одному з цих місць"
+    warning_code_previously_posted_html: "Цей код був опублікований раніше в %{script_links}. Повторні публікації будуть видалені модератором."
+    warning_license_missing_html: "Ви не вказали <code>@license</code>. Публікуючи код на %{site_name}, ви дозволяєте іншим його використовувати, але за допомогою ліцензії можна вказати, як цей код можна видозмінювати і поширювати. Наприклад, <code>// @license MIT</code> означає, що всім дозволено видозмінювати і поширювати написаний вами код. {license_chooser_link:Більше інформації про ліцензії можна знайти тут.} Якщо ви не вкажете ліцензію, %{site_name} буде вважати, що іншим заборонено вносити зміни чи поширювати копії. Зауважте, що якщо ви не є єдиним автором коду, ви не можете опублікувати його без дозволу решти авторів."
+    warning_license_missing_override_html: "Зберегти без ліцензії"
+    additional_info_locale_prompt: "(Виберіть мову)"
+    additional_info_add_localized: "Додати перекладену додаткову інформацію"
+    additional_info_locale_repeated: "Надайте тільки одну додаткову інформацію для '%{locale_code}' мови."
+    localized_additional_info_with_no_name: "Додаткова інформація була вказана для '%{locale_code}' мови, але при цьому @name:%{locale_code} не було вказано."
+    invalid_matchers: "Використано недійсні збіги: %{matches}"
+    code_syncing_from_url_html: "Код скрипту налаштовано на синхронізацію з: %{field}"
+    provide_code_syncing_from_url_html: "%{site_name} може імпортувати скрипти, які вже розміщених в іншому місці, наприклад, у системі контролю версій (як GitHub), ваш власний сервер або інший хостинг сайт користувацьких сценаріїв. Щоб включити синхронізацію для вашого сценарію, надайте URL: %{field}"
+    sync_type_intro: "Скрипт буде синхронізовано:"
+    sync_type_1:
+      name: Вручну
+      description: перевірка на оновлення буде здійснюватися лише за вашим запитом
+    sync_type_2:
+      name: Автоматично
+      description: перевірка оновлень буде проводитись періодично
+    sync_type_3:
+      name: Вебхук
+      description: буде оновлюватись при будь-якій зміні до цього файлу у вашому репозиторію
+    sync_name_and_description: "%{name} - %{description}"
+    sync_failed_info_html: "Остання спроба синхронізації відбулась %{date}, і в результаті неї трапилась %{error}."
+    sync_success_info_html: "Остання успішна спроба синхронізації відбулась %{date}."
+    sync_never_succeeded: "Синхронізації ніколи не завершилась успішно."
+    sync_additional_info: Ви можете за бажанням синхронізувати додаткову інформацію свого скрипта.
+    add_synced_additional_info: Додайте перекладену, синхронізовану додаткову інформацію
+    update_and_sync: "Оновити та синхронізувати зараз"
+    update_no_sync: "Оновити"
+    turn_off_syncing: "Вимкнути синхронізацію для цього скрипту"
+    additional_info_default_sync_html: "Додаткова інформація за замовчуванням (мова повинна відповідати <code>@name</code>)"
+    additional_info_localized_sync_html: "Для мови (повинні відповідати <code>@name:XX</code>)"
+    sync_url_placeholder: "(URL)"
+    sync_successful: Скрипт успішно синхронізовано.
+    sync_no_changes: Скрипт успішно синхронізовано, але жодних змін не знайдено.
+    sync_error: Помилка синхронізації скрипту - %{error}.
+    sync_turned_off: Синхронізація скриптів вимкнена.
+    screenshots_add: "Додати:"
+    screenshots_remove: "Видалити"
+    replacement_script_explanation: "(Необов'язково) Оберіть інший сценарій, що замістить цей. Уведіть URL замісного сценарію:"
+    diff_title: "%{script} - Різниця версій"
+    diff_old_version: "Стара:"
+    diff_new_version: "Нова:"
+    diff_lines_of_context: "Рядки змін:"
+    diff_ignore_whitespace: "Ігнорувати зміни в табуляції"
+    diff_terser: "Очистити код перед порівнянням "
+    diff_refresh: "Оновити"
+    diff_no_change: "Не знайдено відмінностей."
+    good_rating_explanation: "Кількість людей, які оцінили його як Хороший, чи додали в улюблені."
+    ok_rating_explanation: "Кількість людей, які оцінили його як Непоганий."
+    bad_rating_explanation: "Кількість людей, які оцінили його як Поганий."
+    write_your_own_html: "%{post_a_script_link} (або %{learn_to_write_scripts_link})"
+    post_a_script_link_text: "Опублікуйте свій скрипт"
+    learn_to_write_scripts_link_text: "дізнайтесь як його створити"
+    feedback_or_report: "%{feedback_link:Задати запитання, залишити відгук}, або %{report_link:повідомити про скрипт}."
+    support_feedback_or_report: "Відвідайте сайт автора, щоб %{support_url:отримати підтримку}, %{feedback_link:поставити питання, залишити відгук}, або %{report_link:поскаржитись на сценарій}."
+    support_email_feedback_or_report: "Ви можете зв'язатись з автором по email, щоб %{support_url:отримати підримку}, %{feedback_link:поставити питання, залишити відгук}, або %{report_link:поскаржитись на сценарій}."
+    adult_content: "Вміст для дорослих"
+    adult_content_self_report: "Цей сценарій містить вміст для дорослих або для сайту, який містить вміст для дорослих."
+    adult_content_self_report_explanation: "%{site_name} дозволяє сценарії з вмістом для дорослих, але вони повинні бути відзначені, як такі, так що користувачі можуть вибрати чи шукати їм це."
+    not_adult_content_self_report_html: "Це скрипт <strong>не</strong> містить вміст для дорослих і <strong>не</strong> для сайту, який містить вміст для дорослих."
+    not_adult_content_self_report_explanation: "%{site_name} дозволяє сценарії з вмістом для дорослих, але вони повинні бути відзначені, як такі, так що користувачі можуть вибрати чи шукати їм це. Сценарій був відзначений як такий, що має вміст для дорослих. Ви можете повідомити, що це не так; це буде розглянуто модератором."
+    adult_content_on_greasy_logged_in_error: "Цей сценарій більше не доступні на цьому сайті з поточними %{edit_account_link: налаштуваннями облікового запису користувача Greasy Fork}."
+    adult_content_on_greasy_not_logged_in_error: "Цей сценарій більше не доступний анонімно на цьому сайті. %{login_link:Увійдіть} і перевірте налаштування облікового запису Greasy Fork."
+    non_adult_content_on_sleazy: "Цей сценарій не доступний на цьому сайті."
+    not_js_convertible_override_header: "Перетворення в JS"
+    adult_marker: "(Для дорослих)"
+    deleted_marker: "(Видалений)"
+    locked_marker: "(Заблокований)"
+    unlisted_marker: "(Прихований)"
+    library_marker: "(Бібліотека)"
+    libraries_title: "Бібліотеки"
+    by_site_list_filter: "Фільтр за назвою сайта:"
+    search_placeholder: "Знайти скрипти"
+    updated: "Скрипт оновлено"
+    preview_additional_info: "Перегляд"
+    must_confirm: "Ви повинні підтвердити свій аккаунт перед тим як ви зможете опубліковувати скрипти. Ви маєте два способи підтвердження - додати зовнішній вхід або відправити лист з підтвердженням. "
+    must_confirm_email_button: "Надіслати посилання для підтвердження на %{email}"
+    authors_heading: "Автори"
+    error_unauthorized_copy: "Схоже цей код є неавторизованою копією %{script}. Будь ласка, зверніться до %{site_name} %{rules_link:rules} про публікацію скриптів."
+    invitations:
+      form_title: "Запросити інших авторів"
+      invited_user_url_label: "Користувач, якого можна запросити"
+      invited_user_placeholder: "URL профілю користувача на %{site_name}"
+      submit: "Надіслати запрошення"
+      invalid_user_url: "URL-адреса запрошеного користувача недійсна."
+      already_author: "Користувач, якого ви вказали, вже є автором цього скрипта."
+      sent: "Запрошення надіслано."
+      subject: "Запрошення для %{script_name}"
+      body: "Вас запросили стати автором %{script_name} (%{script_url}) на %{site_name}. Щоб підтвердити запрошення, перейдіть за посиланням %{accept_url} ."
+      current_user_already_author: "Ви вже є автором цього скрипта."
+      invitation_not_found: "Запрошення не знайдено."
+      invitation_expired: "Закінчився термін дії запрошення."
+      invitation_accepted: "Тепер ви є автором цього скрипта."
+    remove_author:
+      heading: "Видалити авторів"
+      success: "%{user_name} був видалений як автор."
+      remove_button: "Видалити"
+      remove_confirm: "Ви впевнені, що хочете видалити %{user_name} як автора?"
+      failure: "Неможливо видалити автора."
+    rate_limited: "Ви опублікували дуже багато скриптів за останній час. Повторіть спробу пізніше."
+    new_script_notice:
+      title: "Що ви намагаєтеся зробити?"
+      install_link_html: "Я хочу <b>встановити та використовувати</b> скрипт."
+      share_link_html: "Я <b>написав</b> скрипт та хочу <b>поділитись</b> ним з іншими."
+    new_title:
+      js: "Додати новий скрипт"
+      css: "Додати новий стиль"
+    update_title: "Додати нову версію %{script}"
+    install_help_dialog:
+      js:
+        bypass: (У мене вже є менеджер скриптів, дайте мені встановити його!)
+      close_dialog: ОК
+    antifeatures:
+      types:
+        ads:
+          title: Реклама
+          description_html: Цей скрипт <b>додає рекламу</b> на сайти які ви відвідуєте.
+        tracking:
+          title: Стеження
+          description_html: Цей скрипт містить код який <b>відслідковує ваші дії</b>.
+        miner:
+          title: Криптомайнер
+          description_html: Цей скрипт містить криптомайнер який <b>використовуватиме ресурси вашого пристрою</b> коли активний.
+      cancel_install: Скасувати
+    badges:
+      js:
+        short: JS
+        long: Сценарій користувача
+      css:
+        short: CSS
+        long: Стиль користувача
+  script_sets:
+    favorites_name: "Улюблені"
+    delete: "Видалити цей набір скриптів"
+    delete_confirmation: "Ви впевнені, що хочете видалити цей набір скриптів?"
+    site_default_sort: "(За замовчуванням сайту)"
+    edit_scripts:
+      heading: "Скрипти"
+      included_none: "(Жодного)"
+      remove_included: "Вилучити відмічені"
+      excluded_none: "(Жодного)"
+      remove_excluded: "Вилучити відмічені"
+    edit_sets:
+      heading: "Набори скриптів"
+      included_none: "(Жодного)"
+      remove_included: "Вилучити відмічені"
+      excluded_none: "(Пусто)"
+      add_label: "Додати скрипти (URL посилання або ID, відокремленні пробілами)"
+    calculated_list_more:
+      one: "Та ще %{count}..."
+      few: "Та ще %{count}..."
+      many: "Та ще %{count}..."
+      other: "Та ще %{count}…"
+    save: "Зберегти"
+    saved: "Набір скриптів збережено."
+  home:
+    title: "%{site_name} - безпечні і корисні скрипти користувачів"
+    welcome: "Ласкаво просимо на %{site_name}, сайт для Користувацьких скриптів (user scripts)."
+    sleazy_title: "%{site_name} - безпечні і корисні скрипти користувачів для дорслих"
+    sleazy_welcome: "Ласкаво просимо на %{site_name}, сайт для скриптів користувачів для дорослих."
+    explain_user_scripts_heading: "Що таке скрипти користувачів?"
+    explain_user_scripts_html: "Скрипти користувачів дають вам в контроль над переглядом вебсторінок. Після встановлення вони покращують сайти додаючи функціонал, роблять їх легшими для користування, або усувають дратівливі деталі. Скрипти користувачів на %{site_name} були написані іншими користувачами, які діляться ними зі світом. Вони відкриті для встановлення і прості у використанні."
+    installing_step1_header: "Крок 1: Встановити менеджер скриптів"
+    installing_step1_caption: "Tampermonkey для Chrome"
+    installing_step1_description_html: >
+        <p>Для використання скриптів вам необхідно спочатку встановити менеджер користувацьких
+        скриптів. Який менеджер скриптів буде залежати від того яким браузером ви
+        користуєтесь.</p>
+    desktop_browsers:
+      title: Комп'ютер
+    android_browsers:
+      title: Телефон (Android)
+    ios_browsers:
+      title: Телефон (iOS)
+      browser_list_html: |
+          <ul>
+          <li>Safari: %{safari_tampermonkey_link:Tampermonkey} або %{safari_userscripts_link:Userscripts}</li>
+          <li>%{gear_link:Gear}: (додаткового програмного забезпечення не потрібно)
+          </ul>
+    installing_step2_header: "Крок 2: Встановити користувацький скрипт"
+    installing_step2_description_html: >
+        <p>%{browse_link:Відкрийте цей сайт} щоб знайти користувацький скрипт який
+        хочете спробувати. Ось список найпопулярніших скриптів:</p>
+
+        %{highlighted_scripts_list}
+
+        <p>Після того як ви знайшли користувацький скрипт, натисніть на зелену кнопку
+        "Встановити цей скрипт" на сторінці скрипту, після чого ваш менеджер запросить
+        вас підтвердити встановлення.</p>
+    installing_step3_header: "Крок 3: Використовувати користувацький скрипт"
+    installing_step3_description_html: >
+        <p>Відкрийте сайт який буде змінено користувацьким скриптом. Він повинен автоматично
+        виконати свою роботу. Після певного часу використання користувацького скрипту,
+        поверніться туди звідки завантажили його і залиште відгук для автора.</p>
+  users:
+    sign_in_title: "Увійти в %{site_name}"
+    sign_in_description: "Увійшовши в %{site_name} дозволяє створювати свої скрипти та залишати відгуки про скрипти інших користувачів. Щоб переглядати і встановлювати скрипти вам не обов'язково входити."
+    sign_in_external: "Увійти за допомогою зовнішнього сервісу"
+    sign_in_with: "Увійти за допомогою %{provider}"
+    sign_in_password: "Увійти за допомогою паролю"
+    sign_in_email_used_no_external_services_html: "'%{email}' вже використовується користувачем '%{user_name}'. Якщо це ви, і ви хочете додати можливість входу за допомогою %{provider}, %{sign_in_link} на свій обліковий запис, а потім додати метод входу %{provider} ."
+    sign_in_email_used_with_external_services_html: "'%{email}' вже використовується користувачем '%{user_name}', який ввійшов з використанням %{existing_providers}. Якщо це ви, і ви хочете, щоб додати метод входу %{provider}, спочатку %{sign_in_link} на свій обліковий запис, а потім додайте новий метод входу %{provider}."
+    sign_in_email_used_sign_in_link: "увійти"
+    sign_in_email_missing: "%{site_name} потребує електронну пошту, щоб створити новий обліковий запис, але %{provider} не надав нам її. Ви можете додати її до %{provider}, та спробувати увійти знову, або створити нормальний обліковий запис з електронною поштою/паролем на %{site_name}, а пізніше додати %{provider} до вашого облікового запису."
+    sign_in_name_used: "Ім'я '%{name}' вже зайняте. Прохання вибрати інше."
+    sign_in_name_used_submit: "Надіслати"
+    control_panel: "Панель керування"
+    discussions_on_scripts: "Обговорення ваших скриптів"
+    discussions_on_scripts_feed_alt: "RSS Потік"
+    discussions_on_scripts_none: "Ще немає!"
+    discussions_on_scripts_more: "Більше обговорень..."
+    script_list: "Скрипти"
+    script_list_none: "Жоден скрипт ще не опубліковано."
+    script_list_none_for_filter: "За даним фільтром скриптів не знайдено."
+    script_list_none_same_user_html: "Ви ще не створили жодного скрипту. %{script_list_none_same_user_info_link}"
+    script_list_none_same_user_info_link_text: "Хочете дізнатись як?"
+    deleted_script_list: "Видалені скрипти"
+    unlisted_script_list: "Недоступні сценарії"
+    sign_out: "Вийти"
+    edit: "Змінити обліковий запис"
+    edit_sign_in: "Змінити методи входу"
+    edit_sign_in_title: "Змінити методи входу"
+    edit_sign_in_password: "Пароль"
+    no_password_set_info: "В вашому обліковому записі не налаштований пароль."
+    set_password: "Встановити пароль"
+    update_password: "Оновити пароль"
+    update_password_no_match: "Паролі не співпадають."
+    password_updated: "Пароль оновлено."
+    remove_password_info: "Ви можете видалити свій пароль і покладатися виключно на зовнішні методи входу."
+    remove_password: "Видалити пароль"
+    cant_remove_password: "Ми не можемо видалити пароль - ви не будете мати змоги увійти!"
+    cant_remove_sign_in: "Ми не можемо видалити %{provider} - ви не будете мати змоги увійти!"
+    password_removed: "Пароль видалено."
+    edit_sign_in_external: "Зовнішні методи входу"
+    external_sign_in_info_no_sign_ins: "Ви можете використовувати свої облікові записи на інших сайтах, щоб увійти в %{site_name}."
+    external_sign_in_info_with_sign_ins: "Ви в даний момент ввійшли за допомогою зовнішніх модулів, перерахованих нижче. \"Синхронізації\" входу означає, що вашу інформацію в %{site_name} (наприклад, ім'я користувача та адресу електронної пошти), буде оновлено відповідно до методу входу."
+    external_sign_in_added: "%{provider} метод входу додано."
+    external_sign_in_updated: "%{provider} метод входу оновлено."
+    external_sign_in_removed: "%{provider} метод входу видалено."
+    external_sign_in_failed: "%{provider} похибка входу: %{error}."
+    external_sign_in_already_used: "Додавання %{provider} видало помилку: цей метод вже використовується користувачем '%{user_name}'."
+    syncing_indicator: "(синхронізація)"
+    enable_syncing: "Ввімкнути синхронізацію"
+    disable_syncing: "Вимкнути синхронізацію"
+    remove_external_sign_in: "Видалити"
+    add_external_sign_in_info: "Додати метод входу:"
+    set_up_webhook: "Налаштувати вебхук"
+    list_display_html:
+      one: "%{user_link} - %{count} скрипт"
+      few: "%{user_link} - %{count} скрипта"
+      many: "%{user_link} - %{count} скриптів"
+      other: "%{user_link} - %{count} скриптів"
+    listing_number_of_scripts: "Кількість скриптів"
+    listing_new_scripts: "Нові скрипти"
+    listing_updated_scripts: "Оновлені скрипти"
+    listing_registration_date: "Дата реєстрації"
+    listing_title: "Користувачі"
+    listing_banned_filter:
+      all: "Всі"
+    listing_author_filter:
+      script_author: "Автор скрипта"
+      all: "Всі"
+    search_placeholder: "Пошук користувачів"
+    locale_prompt: "(Виберіть мову)"
+    show_ads_description: "Підтримуйте %{site_name}, дозволяючи йому показувати вам рекламу"
+    show_sensitive_description: "Показати скрипти з вмістом для дорослих"
+    preferred_markup_description: "Буде використовуватися для нових сценаріїв та повідомлень."
+    greasy_fork_scripts_link:
+      one: "%{user_name} також має %{count} скрипт на Greasy Fork'у."
+      few: "%{user_name} також має %{count} скрипти на Greasy Fork'у."
+      many: "%{user_name} також має %{count} скриптів на Greasy Fork'у."
+      other: "%{user_name} також має %{count} скриптів на Greasy Fork'у."
+    delete_link: "Видалити аккаунт"
+    delete:
+      submit: "Видалити аккаунт"
+      confirmation:
+        confirm: "Видалити '%{user_name}'"
+        cancel: "Скасувати видалення"
+        cancelled: "Видалення скасовано."
+        completed: "Ваш аккаунт було видалено."
+    badges:
+      moderator:
+        long: Модератор
+      author:
+        short: Автор
+        long: Автор цього скрипта
+    notifications:
+      discussion_defaults:
+        title: Сповіщення форуму
+      save_button: Оновити налаштування сповіщень
+      title: Сповіщення
+      unsubscribe_all: Скасувати підписку на усі сповіщення
+      unsubscribe_all_success: Ви скасували підписку на всі сповіщення.
+  webhooks:
+    info:
+      language_note: Так як інтерфейси GitHub, GitLab та Bitbucket на англійський мові, то інструкції нижче будуть також англійською.
+  help:
+    sections:
+      usage: Використання
+      development: Розробка
+      miscellaneous: Різне
+    installing_user_scripts:
+      title: 'Як встановлювати користувацькі скрипти'
+    installing_user_styles:
+      title: 'Як встановлювати користувацькі стилі'
+    meta_keys:
+      title: "Мета ключі які розпізнає %{site_name}"
+      intro_html: "Це <a href=\"http://wiki.greasespot.net/Metadata_Block\">список мета полів</a>, які %{site_name} буде читати в скриптах користувачів. Значення поза цим списком можуть бути включені в сценарії, і будуть присутні у встановленому скрипті, але не мають ніякого ефекту в інтерфейсі %{site_name}'у."
+      name: "Назва скрипту, яка використовується в якості заголовка та в посиланнях. Обов'язкове поле."
+      name_localized_html: "Ім'я скрипта в певній мові, де XX <a href=\"http://www.loc.gov/standards/iso639-2/php/code_list.php\">ISO 639-1 2-х літерний код</a>, а YY додатковий <a href=\"https://www.iso.org/obp/ui/#search\">ISO 3166 код країни</a>. Заміняє <code>@name</code>, коли користувач перемикає на відповідну мову."
+      description: "Опис того, що робить скрипт. Показано як текст під назвою скрипта. Обов'язкове поле."
+      description_localized_html: "Опис скрипта в певній мові, де XX <a href=\"http://www.loc.gov/standards/iso639-2/php/code_list.php\">ISO 639-1 2-х літерний код</a>, а YY додатковий <a href=\"https://www.iso.org/obp/ui/#search\">ISO 3166 код країни</a>. Заміняє <code>@description</code>, коли користувач перемикає на відповідну мову."
+      namespace_html: "Поєднання <code>@namespace</code> і <code>@name</code> використовується менеджерами скриптів користувачів, щоб побачити, чи вже встановлений скрипт. Для %{site_name} важливі ці області і буде попереджати, якщо вони змінились при оновленні."
+      updateURL: "Опишіть, як менеджери скриптів користувачів повинні отримувати оновлення. %{site_name} очистить ці поля, щоб змусити будь-який сценарій, встановлений з %{site_name} оновлюватись з %{site_name}."
+      supportURL: "URL для сторінки, де користувачі можуть отримати підтримку до вашого скрипту (наприклад трекер помилок, форум, адреса електронної пошти). URL підтримки відображається на сторінці зворотного зв'язку скрипту."
+      contributionURL_html: "URL для сторінки, де користувачі можуть внести пожертву автору скрипта. Внесок URL відображається на сторінці зворотного зв'язку скрипта. URL-адреси можуть бути HTTP, HTTPS, або протоколи Bitcoin. Щоб додати посилання на сторінку PayPal для пожертвувань, використовуйте URL у форматі <a href=\"https://www.paypal.com/cgi-bin/webscr?cmd=_donations&business=your.email.here@example.com&item_name=Greasy+Fork+donation\">https://www.paypal.com/cgi-bin/webscr?cmd=_donations&business=your.email.here@example.com&item_name=Greasy+Fork+donation</a>, замініть приклад адреси електронної пошти вашим власним."
+      contributionAmount_html: "Пропонована кількість пожертви, використовується в поєднанні з <code>@contributionURL</code>."
+      compatible_html: "Позначити цей скрипт як сумісний з браузером. Інформація про сумісність буде показана на сторінці скрипту. Додаткові коментарі про сумісності, можуть бути включені у форматі <code>@compatible firefox Must disable pop-up blocker</code>. Відомі браузери: %{browsers}."
+      incompatible_html: "Позначити цей скрипт як несумісний з браузером. Інформація про сумісність буде показана на сторінці скрипта. Додаткові коментарі про сумісності, можуть бути включені у форматі <code>@incompatible firefox Broken since Firefox 23</code>. Відомі браузери: %{browsers}."
+    writing_user_scripts:
+      title: "Як писати користувацькі скрипти"
+      content_html: "<p>Написання користувацьких скриптів вимагає знання JavaScript. \n<a href=\"http://wiki.greasespot.net/Tutorials\">Статті з GreaseSpot Wiki</a> повинні дати вам початковий поштовх як в цілому, так і як він деталях до написання користувацьких скриптів на JavaScript. Перевірка чужих скриптів може бути корисною. Вас також може зацікавити %{code_rules_link} та %{meta_keys_link}. Якщо вам потрібна допомога з написання скрипту, не соромтесь і %{ask_in_forum_link}.</p><p>Щоб публікувати на %{site_name}, вам потрібно зареєструватись. Тоді з вашої %{user_page_link}, перейдіть по посиланню по %{post_new_script_link}.</p>"
+      ask_in_forum_link_text: 'задайте питання на форумі'
+      user_page_link_text: 'сторінки користувача'
+      post_new_script_link_text: 'публікації нового скрипту'
+    code_rules:
+      title: "Правила для публікації скриптів на %{site_name}"
+      code_header: Код
+      reposting_deleted: Не публікуйте повторно сценарії, що були видалені через порушення правил; натомість користуйтесь функцією "оскаржити". Повторна публікація видалених скриптів може призвести до бану.
+    external_scripts:
+      title: "Політика %{site_name}'у щодо зовнішніх сценаріїв"
+    script_rewriting:
+      title: "Як %{site_name} буде переписувати опубліковані скрипти"
+    site_feedback_link: "Повідомити про Проблему або Побажання на %{site_name}"
+    credits:
+      title: "Подяка"
+      authors_credit: "%{site_name} не було б можливим без авторів, які вносять вклад в розвиток цього ресурсу написанням скриптів."
+      developers_credit: "%{site_name} був побудований завдяки %{developers_link:цим людям}, а також всім, хто повідомляє про помилки та вносить пропозиції щодо покращення роботи ресурсу."
+      translators_credit: "%{site_name} був перекладений зусиллями %{translators_link:перекладачів Greasy Translation Force на Transifex'і}:"
+    help_with_greasymonkey: "Допомога з Greasemonkey"
+    contact:
+      title: "Сконтактуватись з кимось"
+    privacy_policy:
+      title: "Політика приватності"
+  moderator_logs:
+    date_column: "Дата"
+    moderator_column: "Модератор"
+    action_column: "Дія"
+    reason_column: "Причина"
+    item_script_html: "Скрипт: %{script_link}"
+    item_script_lock_appeal: "%{appeal_link:Заява #%{appeal_id}}"
+  reports:
+    reason:
+      spam: "Спам"
+  discussions:
+    title: Обговорення
+    comment_date: "Опубліковано: %{date}"
+    last_comment: "Останній: %{user} %{date}"
+    new_discussion_heading: "Опублікувати відгук, коментар або запитання"
+    new_discussion_submit: "Опублікувати коментар"
+    new_comment_heading: "Опублікувати відповідь"
+    new_comment_submit: "Опублікувати відповідь"
+    back_to_feedback: "< Відгуки до %{script}"
+    edit_comment_link: "Редагувати"
+    edit_comment_header: "Редагувати коментар"
+    delete_comment: "Видалити"
+    delete_comment_confirm: Ви впевнені, що хочете видалити цей коментар?
+    delete_discussion: "Видалити"
+    delete_discussion_confirm: Ви впевнені, що хочете видалити цю розмову?
+    cancel_update_comment: "Скасувати"
+    quote_comment: "Цитувати"
+    review_heading_html: "Відгук: %{rating}"
+    ratings:
+      bad: "Погано - скрипт не працює"
+      good: "Добре - скрипт працює добре"
+    ratings_short:
+      question: "Запитання/коментар"
+      bad: "Погано"
+      ok: "Нормально"
+      good: "Добре"
+    read_filter:
+      all: Всі
+      read: Прочитано
+      unread: Не прочитано
+    locale_filter:
+      label: Мова
+      all: Всі
+    user_activity:
+      title: "Останні коментарі"
+    subscribe: Підписатися
+    unsubscribe: Відписатися
+    notify: Повідомляти мене про будь-які відповіді
+    categories:
+      greasyfork:
+        name: Відгуки Greasy Fork
+      development:
+        name: Розробка
+      script-discussions:
+        name: Обговорення скриптів
+    mark_all_read: Відмітити як прочитане
+  conversations:
+    new_button: Створити обговорення
+    send_message: Надіслати повідомлення
+    no_recent_conversations: У вас немає недавніх розмов.
+  screenshots:
+    requirements: "Максимум %{number} PNG, GIF, JPEG, або WebP зображень, кожне з яких менше за %{size}."
+  common:
+    allowed_elements_link: "(Переглянути дозволений код.)"
+    allowed_elements_and_attributes_title: "Допустимі елементи HTML"
+    allowed_elements_intro: "Наступні елементи і атрибути допускаються. Це відноситься як до HTML так і до Markdown (після перетворення в HTML)."
+    allowed_elements_extra_info: "Проміжки будуть перетворені на р або br елементи. URL-адреси будуть автоматично перетворені в посилання."
+    not_found_text: "404 - сторінку не знайдено."
+    not_found_title: "404 - Сторінку Не Знайдено"
+    not_found_link_home: "Додому."
+    suggest_locale: "%{site_name} доступна на %{locale_name}."
+    incomplete_locale: "%{locale_name} переклад %{site_name}'у завершений тільки на %{percent}. Ви можете це змінити."
+  activerecord:
+    attributes:
+      user:
+        name: "Назва"
+        profile: "Профіль"
+        locale: "Бажана мова"
+        show_ads: "Показувати рекламу"
+        show_sensitive: "Вміст для дорослих"
+        preferred_markup: "Бажана розмітка"
+      script:
+        name: "Назва"
+        description: "Опис"
+        locale: "Мова"
+        code: "Код"
+        changelog: "Зміни версій"
+        type: "Тип скрипту"
+        additional_info: "Додаткова інформація"
+        screenshots: "Скріншоти"
+        replaced_by_script_id: "Скрипт заміна"
+      script_set:
+        description: "Опис"
+      discussion:
+        rating: "Рейтинг"
+  errors:
+    messages:
+      script_missing_name: "обов'язково - вкажіть, щоб було присутнє @name"
+      script_missing_description: "обов'язково - вкажіть, щоб був присутній @description"
+      script_name_same_as_description: "повинно відрізнятись від імені"
+      script_sync_identifier_bad_protocol: "повинно бути посиланням HTTP або HTTPS"
+      script_too_many_screenshots: "Прикріплено забагато скріншотів - максимальна кількість %{number}"
+      cannot_be_self_reference: "не може бути тим же скриптом"
+      cannot_be_deleted_reference: "не може бути видаленим скриптом"
+      must_be_greasy_fork_script: "повинно бути посиланням на скрипт в %{site_name}"
+      script_update_not_utf8: "завантажений текст повинен бути UTF-8"
+      script_disallowed_require: "використовує незатверджений сторонній скрипт: %{code}"
+  opensearch:
+    short_name: "%{site_name} пошук"
+    description: "Шукати користувацькі скрипти на %{site_name}."
+    long_name: "%{site_name} пошук скриптів користувачів"
+    attribution: "Авторське право належить авторам скриптів, див. сторінку кожного скрипта за інформацією про ліцензування"
+  mailers:
+    consecutive_bad_ratings:
+      notify:
+        subject: "Ваш скрипт %{script_name} на %{site_name} отримав багато поганих рецензій."
+    script_comment:
+      subject: "Ваш скрипт %{script_name} на %{site_name} отримав коментар."
+    comment_mentioned:
+      subject: "Користувач '%{commenter_name}' згадав вас на %{site_name}."
+    new_message:
+      subject: "%{user} надіслав вам повідомлення на %{site_name}"
+      intro: "Користувач %{user_link:%{user_name}} надіслав вам повідомлення на %{site_name}."
+    script_lock_appeal:
+      dismiss:
+        intro_html: Ваше оскарження видалення %{script} було відхилено модератором. Скрипт залишиться видаленим.
+        moderator_notes: "Модератор прокоментував:"
+      unlock:
+        moderator_notes: "Модератор прокоментував:"
