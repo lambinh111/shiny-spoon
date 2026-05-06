@@ -1,0 +1,5 @@
+<% if @ad_method&.ea? %>
+  <%= render(partial: 'shared/ea_text_ad', locals: {ad_method: @ad_method, ea_div_id: 'error-show-ea'}) %>
+<% end %>
+
+<p><%= @text %></p>
